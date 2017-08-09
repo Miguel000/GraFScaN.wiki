@@ -19,7 +19,11 @@ Different active attacks were implemented:
 
 Passive attacks:
 
-+ fingerprint the version of server
++ Fingerprint the version of server
+
+#### Anonymity
+
+You can use -tor to use Tor Network in the active/passive attacks.
 
 ### Input
 
@@ -32,4 +36,8 @@ The tool scanning IPs in different formats:
 ### Output
 
 + JSON object with the report.
+
+## License 
+
+GNU General Public License v3.0
 
