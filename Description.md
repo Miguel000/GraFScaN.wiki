@@ -1,4 +1,4 @@
-# Desciption of GraFScaN tool
+# Description of GraFScaN tool
 
 ## Features
 
